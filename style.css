@@ -1,0 +1,219 @@
+
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+
+}
+html body{
+  height: 100%;
+  width: 100%;
+}
+
+.herosection{
+  background-image: url(./ReactNativeAssets/bg\ image\ 4.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100%;
+
+}
+
+.overlay button{
+  background: linear-gradient(to right, white, rgb(221, 157, 157));
+  border: none;
+  border-radius: 50px;
+  width: 300px;
+}
+
+
+
+.overlay{
+    position: absolute;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    width: 65%;
+    height: 100%;
+    backdrop-filter: blur(6px);
+    background: rgba(0, 0, 0, 0.2);
+     clip-path: polygon(0 0, 100% 0, 85% 100%,0% 100%);
+    padding: 5vw 5vw;
+ 
+ 
+  
+}
+
+
+ /* <!-- Why choose --> */
+
+.indianred{
+  color: indianred;
+}
+.indianredBg {
+  background-color: rgb(246, 195, 195);
+}
+.indianredlightbg{
+  background-color: rgb(255, 241, 241);
+}
+
+ /* <!-- Why Partner with BMdu  --> */
+ 
+.partner-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 80px;
+
+  .text-content {
+    flex: 1 1 500px;
+
+    .section-title {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+
+      .feature-card {
+        padding: 20px;
+        border-radius: 10px;
+        text-align: center;
+        height: 250px;
+
+        .icon-wrapper {
+          display: flex;
+          justify-content: center;
+          margin-bottom: 15px;
+
+          img {
+            width: 70px;
+            height: 70px;
+            object-fit: contain;
+            padding: 5px;
+          }
+        }
+      }
+    }
+  }
+
+  .image-wrapper {
+    flex: 1 1 50px;
+    display: flex;
+   
+
+    img {
+      max-width: 500px;
+      height: auto;
+     
+    }
+  }
+}
+
+
+@media (max-width: 768px) {
+  .partner-section {
+    flex-direction: column;
+
+    .features-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .image-wrapper {
+      margin-top: 30px;
+    }
+  }
+}
+/* Our React Native Development Services */
+
+.service-wrapper {
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ 
+
+}
+
+.service-div {
+  background-image: url('./ReactNativeAssets/bg images.png');
+  background-size: cover;
+  background-position: center;
+  width: 600px;
+  height: 300px;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  
+}
+.service-div2 {
+  background-image: url('./ReactNativeAssets/bg\ image\ 2.png');
+  background-size: cover;
+  background-position: center;
+  width: 600px;
+  height: 300px;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  
+}
+.service-div3 {
+  background-image: url('./ReactNativeAssets/bg\ image3.png');
+  background-size: cover;
+  background-position: center;
+  width: 600px;
+  height: 300px;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  
+}
+.service-div4 {
+  background-image: url('./ReactNativeAssets/image.png');
+  background-size: cover;
+  background-position: center;
+  width: 600px;
+  height: 300px;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  
+}
+
+.service-overlay {
+  background-color: rgba(255, 189, 189, 0.8);
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+
+}
+.service-overlay img{
+  background-color: white;
+  height: 70px;
+  width: 70px;
+  padding: 5px;
+  border-radius: 10px;
+
+}
+
+.services-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 30px;
+  width: 100%;
+  align-items: center;
+  justify-items: center;
+
+  
+}
